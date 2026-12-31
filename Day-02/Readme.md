@@ -11,7 +11,7 @@
   - while loop
   - do-while loop
 
-## Practice Problems
+## Practice Problems    (Solution is inside the Day-02 folder under conditional-statement folder)
 1. Check whether a number is positive, negative, or zero.
 2. Check divisibility by 5 and 11.
 3. Find the largest among three numbers.
